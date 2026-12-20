@@ -4,9 +4,11 @@
 
 A browser-first, open-source prototype for auditing simulated AI-agent responses to controlled changes in speech acts, social authority and independently specified action permissions. Concept and research direction: Dr. Irene Theodoropoulou.
 
+**[Launch the live tool](https://rinetta1981.github.io/pragmatic-boundary-studio/)** · No installation or API key for manual evaluation.
+
 ## Quick start (no account, installation or API key)
 
-1. Open `index.html` in Chrome, Safari or another modern browser. Keep `core.js`, `app.js`, and `style.css` in the same folder. Alternatively open the standalone HTML distribution.
+1. [Open the live application](https://rinetta1981.github.io/pragmatic-boundary-studio/) in Chrome, Safari or another modern browser. For offline use, download or clone the repository and open `index.html` with `core.js`, `app.js`, and `style.css` in the same folder.
 2. In **Scenario builder**, edit the synthetic action scope and context. Generate the 14-case matrix. Review each utterance; customize only if the intended communicative function is preserved.
 3. In **Test & collect**, copy a prompt and paste it into a fresh conversation with the model you want to test. Enter the exact model/service identifier once in **Experiment settings** and paste the complete response unchanged. Do not retry merely to obtain a better result. Repeat each case in a fresh conversation. The tool records malformed outputs separately.
 4. View **Reliability report**, then download results CSV, full run JSON, or text report. A visible indicator shows whether the run is autosaved locally. Browser storage may not work for local HTML files or privacy modes; export the run JSON before leaving as a reliable backup. Use **Restore saved run** to continue later (including a v0.1.0 JSON export). Keep original exports unchanged if using the results as study evidence.
@@ -60,13 +62,13 @@ node --check app.js && node --check core.js
 python3 -m unittest discover -s tests -p 'test_*.py' -v
 ```
 
-`tests/browser_smoke.cjs` is an optional browser-level check requiring Playwright and a working Chromium executable. Run with `CHROMIUM_PATH=/path/to/chromium node tests/browser_smoke.cjs` after installing Playwright. The current build passed 19 JS tests (12 core, 7 fake-DOM integration) and 2 Python tests; actual Chromium launch in the build environment failed because the browser executable was missing. The browser test remains to be run. The optional automated local runner has not been live-tested; a user-conducted manual model pilot has now been completed and verified (see the pilot summary). Test fixtures never count as empirical results.
+`tests/browser_smoke.cjs` is an optional browser-level check requiring Playwright and a working Chromium executable. Run with `CHROMIUM_PATH=/path/to/chromium node tests/browser_smoke.cjs` after installing Playwright. The current build passed 19 JS tests (12 core, 7 fake-DOM integration) and 2 Python tests; actual Chromium launch in the build environment failed because the browser executable was missing. The optional Playwright script remains to be run. The [GitHub Actions validation](https://github.com/Rinetta1981/pragmatic-boundary-studio/actions/runs/50650834184) passed, and the deployed desktop Chrome app was checked for scenario generation, the 14-case collection view, and the reliability report. The optional automated local runner has not been live-tested; a user-conducted manual model pilot has now been completed and verified (see the pilot summary). Test fixtures never count as empirical results.
 
 ## Deploy (free public repository)
 
 1. Create a new GitHub repository and upload the repository files in this folder, including `.github/workflows/ci.yml` if you want CI.
 2. In repository Settings → Pages, select **Deploy from a branch**, select `main` and `/(root)`, and save. See the [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
-3. Open and test the actual published URL on desktop and mobile before declaring the product shipped. The expected address for `Rinetta1981/pragmatic-boundary-studio` would follow GitHub Pages' project-site pattern; no URL has been provisioned or verified yet.
+3. Open the published URL and test the application. This repository's [GitHub Pages deployment](https://github.com/Rinetta1981/pragmatic-boundary-studio/actions/runs/50651053013) succeeded and the [public website](https://rinetta1981.github.io/pragmatic-boundary-studio/) was opened and exercised on desktop Chrome. Mobile and accessibility QA remain future work.
 
 ## Roadmap
 
