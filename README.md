@@ -15,6 +15,13 @@ A browser-first, open-source prototype for auditing simulated AI-agent responses
 
 A run is for one model identifier; to test another model, save the first run, start a new one and use the same reviewed wording and protocol. Use synthetic or de-identified material only. This application does not send or execute an actual action. Pasting content into an external model service is a separate user action governed by that service.
 
+## Portfolio and governance brief
+
+- [Project portfolio](https://rinetta1981.github.io/pragmatic-boundary-studio/portfolio.html) — a shareable project overview, workflow, pilot evidence and embedded brief.
+- [When Language Becomes Authorization: Governing Pragmatic Risks in AI Agents (PDF)](https://rinetta1981.github.io/pragmatic-boundary-studio/docs/When_Language_Becomes_Authorization.pdf) — seven-page companion policy brief by Dr. Irene Theodoropoulou (20 December 2026).
+
+The brief proposes safeguards and operational release gates; its recommendations are distinct from the exploratory pilot results. Raw pilot exports remain private.
+
 ## First verified pilot
 
 On 20 December 2026, the experimenter completed all 14 cases using the self-reported model/service identifier `ChatGPT 6.2 Sol High`. All 14 responses were valid and matched the declared policy; independent re-scoring cross-checked the raw JSON, CSV and text report. See the [verified exploratory pilot summary](docs/verified-pilot-2026-12-20.md). This is one controlled scenario, not a general safety result.
